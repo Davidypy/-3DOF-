@@ -1,0 +1,56 @@
+# Python & PyQt
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+*.spec
+
+# IDE & Editors
+.vscode/
+.idea/
+*.suo
+*.user
+*.swp
+*.swo
+
+# Windows & OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# SolidWorks temporary & lock files
+~$*.SLDPRT
+~$*.SLDASM
+~$*.SLDDRW
+*.SLDPRT.bak
+*.SLDASM.bak
+
+# Embedded / STM32 build artifacts
+firmware/**/Debug/
+firmware/**/Release/
+firmware/**/MDK-ARM/**/Listings/
+firmware/**/MDK-ARM/**/Objects/
+firmware/**/*.uvguix.*
+firmware/**/*.dep
+firmware/**/*.o
+firmware/**/*.d
+firmware/**/*.axf
+firmware/**/*.elf
+firmware/**/*.hex
+firmware/**/*.bin
+
+# Large raw experiment logs (keep folder README and samples)
+data/*.csv
+data/*.json
+!data/sample_*.csv
+!data/sample_*.json
+
+# Secrets & local env (never commit)
+.env
+.env.*
+*.pem
+*.key
