@@ -59,3 +59,4 @@
   - `SESSION-STATE.md`：存在=`True`，首检大小=`2862` 字节，UTF-8 无 BOM=`True`，`CR=0` / `LF=47`，缺失章节=`0`（本节写入后将再次复核编码与纯 LF）。
 - **上级目录无损确认**：`D:\Orca\论文与科研` 下原有目录 `智能桌面机械臂` 时间戳保持 `2026/12/16 22:47:16` 未变更。
 - **阶段 1 校验补充（2026-12-17）**：全目录 19 个文件编码与换行扫描通过（`TOTAL_FILES=19 | FAIL=0`，含 `docs/01_构型选型与总体架构.md` 16,023 字节、`README.md` 2,330 字节、`.gitignore` 769 字节及全部子目录占位文件）。
+- **Git 同步证据（2026-12-17）**：本地仓库初始化完成（`main` 分支，配置 `core.autocrlf=false` 与 `core.quotepath=false`），首次提交 `939f7de`（19 files changed, 538 insertions）已成功推送至 `https://github.com/Davidypy/-3DOF-.git`（`PUSH_EXIT_CODE=0`）。
