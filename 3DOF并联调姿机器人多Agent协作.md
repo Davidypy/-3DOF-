@@ -30,8 +30,8 @@
 | 模块 | 当前已确认基线 | 分区目录 | 待补充 / 待最终确认项 |
 | --- | --- | --- | --- |
 | 三维模型与机械结构 | SolidWorks（本机已检出 `D:\Program Files\SOLIDWORKS Corp\SOLIDWORKS\SLDWORKS.exe`）或现成开源 3D 打印模型；动平台参考手掌大小（设计初稿外径 150 mm） | `cad/`（`solidworks/`、`exports/`、`references/`） | 最终拍板构型（推荐 3-RRS）与三维模型文件生成：待补充 |
-| 控制电路与 EDA | 嘉立创 EDA；供电方案采用 12V 5A 总输入 + 物理急停 + 动力/逻辑双路隔离降压（详见 `docs/01_构型选型与总体架构.md`） | `hardware/`（`lceda/`、`schematics/`、`bom/`） | 嘉立创 EDA 原理图/PCB 工程、最终引脚表与核价 BOM：待补充 |
-| 主控与执行/传感 | 主控：**STM32F407**（推荐封装如 STM32F407VET6）；IMU：**MPU6050**（I2C）；执行器：步进电机或舵机均可（推荐 25kg 金属齿数字舵机，详见构型方案） | `firmware/`、`hardware/` | 最终执行器选型拍板、STM32F407 具体封装子型号：待补充 |
+| 控制电路与 EDA | 嘉立创 EDA（90×90 mm 两层底板，4×M3 孔 `(±36.77, ±36.77)` 与底座对齐）；12V/5A 防反接 + NC 物理急停 + XL4016 6.5V 动力轨 + MP1584 5V / AMS1117 3.3V 逻辑轨单点共地 | `hardware/`（`lceda/`、`schematics/`、`bom/`） | 嘉立创 EDA 工程文件 `.epro` / Gerber 导出与采购实核单价：待补充 |
+| 主控与执行/传感 | 主控：**STM32F407VET6**（LQFP100 核心板插接底板）；执行器：**3×DS3225**（25kg 金属齿数字舵机）；IMU：**MPU6050 (GY-521, 0x68)** | `firmware/`、`hardware/` | 实物装配后实测性能与标定参数：待补充 |
 | 运动学仿真 | Python 3.7.4 + NumPy + Matplotlib（本机 `D:\Anaconda3\python.exe` 已预装） | `simulation/` | 运动学逆解与工作空间验证脚本：待补充 |
 | 上位机软件 | Qt（推荐 Python + **PyQt5**，本机已预装 `PyQt5`、`pyserial`、`numpy`、`matplotlib`） | `host_app/` | 上位机界面工程与启动入口脚本：待补充 |
 | 上下位机通信 | USB 串口（`115200 bps, 8N1`），NMEA 风格定界 ASCII 帧 + XOR 校验（详见 `docs/01_构型选型与总体架构.md`） | `docs/`、`firmware/`、`host_app/` | 随联调验证冻结正式协议版本号 v1.0 |

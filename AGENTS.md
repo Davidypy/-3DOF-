@@ -57,7 +57,7 @@
 - [x] 3DOF 并联调姿构型与执行器最终拍板（已定：3-RRS + 3×25kg 金属齿数字舵机）
 - [x] 运动学逆解与工作空间/限位仿真验证脚本（`simulation/kinematics_3rrs.py`、`simulation/verify_workspace.py`）
 - [x] 三维模型构建（SolidWorks 2023 原生建模）及 STEP/STL 导出（`cad/solidworks/`、`cad/exports/`）
-- [ ] STM32F407 具体子型号封装确认、嘉立创 EDA 原理图/PCB 工程、最终引脚映射表与核价 BOM（`hardware/`）
+- [x] STM32F407VET6 封装冻结、七大子电路原理图架构、冻结引脚表、35 网络嘉立创 EDA 网表/PCB 布局指引及完整机械/电子 BOM（`hardware/`）；嘉立创客户端 `.epro`/Gerber 导出与采购核价待实操补齐
 - [ ] 上位机（PyQt5）启动命令、依赖清单与软件实现（`host_app/`）
 - [ ] STM32F407 固件编译/烧录命令与源码实现（`firmware/`）
 - [ ] 本地 CSV / JSON 日志示例与字段最终定稿（`data/`）
