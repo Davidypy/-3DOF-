@@ -42,7 +42,8 @@
 
 - 上位机依赖安装与启动命令：待补充（上位机代码尚未编写）
 - 下位机固件编译与烧录命令：待补充（STM32F407 工程尚未生成）
-- 运动学仿真与单元测试命令：待补充（仿真脚本尚未生成）
+- 运动学仿真与单元测试命令：`python simulation/verify_workspace.py`（已验证通过）
+- 三维模型参数化重建命令：`python cad/solidworks/build_3rrs_cad.py`（已在本机 SolidWorks 2023 验证通过）
 
 ## 4. 多 Agent 协作分工指令
 

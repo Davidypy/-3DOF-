@@ -54,9 +54,9 @@
 
 ## 7. 当前待补充关键项清单
 
-- [ ] 3DOF 并联调姿构型与执行器最终拍板（已出选型草案 `docs/01_构型选型与总体架构.md`）
-- [ ] 三维模型构建（SolidWorks 原生建模或开源模型适配）及 STEP/STL 导出（`cad/`）
-- [ ] 运动学逆解与工作空间/限位仿真验证脚本（`simulation/`）
+- [x] 3DOF 并联调姿构型与执行器最终拍板（已定：3-RRS + 3×25kg 金属齿数字舵机）
+- [x] 运动学逆解与工作空间/限位仿真验证脚本（`simulation/kinematics_3rrs.py`、`simulation/verify_workspace.py`）
+- [x] 三维模型构建（SolidWorks 2023 原生建模）及 STEP/STL 导出（`cad/solidworks/`、`cad/exports/`）
 - [ ] STM32F407 具体子型号封装确认、嘉立创 EDA 原理图/PCB 工程、最终引脚映射表与核价 BOM（`hardware/`）
 - [ ] 上位机（PyQt5）启动命令、依赖清单与软件实现（`host_app/`）
 - [ ] STM32F407 固件编译/烧录命令与源码实现（`firmware/`）
